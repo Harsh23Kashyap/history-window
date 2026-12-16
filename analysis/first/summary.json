@@ -1,0 +1,29 @@
+{
+  "cases": 174,
+  "method_outputs": 1740,
+  "source_trajectories": 12,
+  "total_gradient_updates": 4032,
+  "final_horizon_cases": 12,
+  "primary_checkpoint_vs_half": {
+    "better": 0,
+    "tie": 12,
+    "worse": 0
+  },
+  "all_cases_checkpoint_vs_half": {
+    "better": 27,
+    "tie": 120,
+    "worse": 27
+  },
+  "max_matched_coordinate_difference": 8.673617379884035e-17,
+  "max_matched_objective_difference": 1.3877787807814457e-17,
+  "matched_failures": 0,
+  "checkpoint_window_fraction_range": [
+    0.5,
+    0.7497556207233627
+  ],
+  "checkpoint_retained_aggregate_vectors": [
+    3
+  ],
+  "known_stop_exact_suffix_can_use_one_aggregate": true,
+  "scope": "Deterministic source constructions and a different-support checkpoint policy; matched-window control is the quality comparator. No practical-training or novel optimizer claim."
+}

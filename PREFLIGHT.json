@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "scope": "Only T=4source first-step/facet fixtures and a9point authored2Dstream; no registered grid outcomes",
+  "checkpoint_query_start": 4,
+  "checkpoint_query_mean": [
+    7.0,
+    1.0
+  ]
+}

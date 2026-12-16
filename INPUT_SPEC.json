@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "families": ["strong", "lipschitz"],
+  "horizons": [32, 64, 128, 256, 512, 1024],
+  "stop_powers": [8, 16, 32, 64, 128, 256, 512, 1024],
+  "stop_offsets": [-1, 0, 1],
+  "min_stop": 8,
+  "cases": 174,
+  "methods": ["last", "uniform_all", "half", "quarter", "sqrt", "linear_all", "ema_09", "checkpoint_half", "matched_checkpoint", "best_produced_oracle"],
+  "ema_beta": 0.9,
+  "c": 1.0,
+  "dtype": "float64",
+  "numeric_rtol": 2e-12,
+  "numeric_atol": 2e-13,
+  "matched_coordinate_atol": 5e-13,
+  "matched_objective_atol": 5e-13,
+  "descriptive_quality_tie_atol": 1e-12,
+  "exclude_initial_optimum_from_ordinary_averages": true,
+  "fixed_time_appendix_reproduction": false,
+  "infinite_dimensional_reproduction": false,
+  "novel_algorithm_claim": false
+}

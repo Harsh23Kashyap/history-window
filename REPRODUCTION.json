@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "byte_checks": {
+    "study.json": true,
+    "summary.json": true,
+    "vectors.npz": true,
+    "TERMINAL.json": true
+  }
+}

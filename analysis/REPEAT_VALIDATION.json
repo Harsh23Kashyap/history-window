@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "cases": 174,
+  "method_outputs": 1740,
+  "source_updates_checked": 4032,
+  "dense_facet_points": 396,
+  "source_suffix_bound_checks": 120,
+  "lipschitz_monotonic_checks": 2016,
+  "max_closed_form_coordinate_difference": 1.474514954580286e-16,
+  "independent_no_model_import": true
+}

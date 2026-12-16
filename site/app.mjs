@@ -77,12 +77,13 @@ function render() {
     m,
   );
   $("scale").setAttribute("aria-pressed", log);
-  $("rules").innerHTML = Object.keys(labels)
+  if (!$("rules").children.length) $("rules").innerHTML = Object.keys(labels)
     .map(
       (k) =>
         `<button data-rule="${k}" aria-pressed="${k === rule}">${labels[k]}</button>`,
     )
     .join("");
+  for (const button of $("rules").querySelectorAll("button")) button.setAttribute("aria-pressed", String(button.dataset.rule === rule));
   $("readout").textContent =
     `${labels[rule]}: ${fmt(m.objective_gap)} · exact half: ${fmt(c.methods.half.objective_gap)} · matched checkpoint window: ${fmt(c.methods.matched_checkpoint.objective_gap)}`;
   $("comparison").innerHTML = Object.entries(c.methods)

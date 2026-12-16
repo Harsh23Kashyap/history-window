@@ -61,7 +61,7 @@ function plot(values, selected) {
     .join(" ");
   let markers = "";
   for (let n = 1; n < values.length; n *= 2)
-    markers += `<line x1="${x(n)}" x2="${x(n)}" y1="20" y2="260" stroke="#a5b09b" stroke-dasharray="3 6"/>`;
+    markers += `<line x1="${x(n)}" x2="${x(n)}" y1="20" y2="260" stroke="#738567" stroke-dasharray="3 6"/>`;
   return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Saved trajectory objective errors and selected averaging window"><rect x="${x(selected.start_produced_index)}" y="20" width="${Math.max(2, x(selected.end_produced_index) - x(selected.start_produced_index))}" height="240" fill="#c7d8b8" opacity=".65"/>${markers}<path d="${path}" fill="none" stroke="#526d83" stroke-width="3"/><text x="4" y="25" fill="currentColor">${fmt(Math.max(...v))}</text><text x="4" y="260" fill="currentColor">${log ? fmt(Math.min(...v)) : "0"}</text><text x="72" y="290" fill="currentColor">Update 1</text><text x="840" y="290" fill="currentColor">${values.length - 1} updates</text></svg>`;
 }
 function render() {

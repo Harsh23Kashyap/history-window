@@ -76,6 +76,11 @@ function render() {
     data.curves.find((x) => x.key === c.trajectory_key).objective_by_update,
     m,
   );
+  const trajectoryValues = data.curves.find(x => x.key === c.trajectory_key).objective_by_update.slice(1);
+  const axisText = document.createElement("p");
+  axisText.className = "axis-readout";
+  axisText.textContent = `Produced-point errors ${fmt(Math.min(...trajectoryValues))} to ${fmt(Math.max(...trajectoryValues))}. Selected support: updates ${m.start_produced_index}–${m.end_produced_index} of ${T}. ${log ? "Logarithmic" : "Linear"} error scale.`;
+  $("curve").append(axisText);
   $("scale").setAttribute("aria-pressed", log);
   if (!$("rules").children.length) $("rules").innerHTML = Object.keys(labels)
     .map(

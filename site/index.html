@@ -208,6 +208,13 @@ body:has(#workbench[hidden]):not(:has(#status button)) > footer {
   visibility: hidden;
 }
 </style>
+<style>
+@media (max-width: 500px) {
+  header { flex-wrap: wrap; gap: 12px; }
+  .controls label { min-width: 0; max-width: 100%; }
+  .controls select { max-width: 100%; overflow: clip; }
+}
+</style>
 </head>
   <body>
     <a class="skip" href="#controls">Skip to study controls</a>
@@ -288,7 +295,7 @@ body:has(#workbench[hidden]):not(:has(#status button)) > footer {
           <p id="coordinate-scope"></p>
         </details>
         <section>
-          <h2>Keep a review</h2>
+          <h2>Record a note about the selected averaging window</h2>
           <p>
             Export a case, its exact control and your note. This is a
             saved-result planner; no optimizer runs in your browser.

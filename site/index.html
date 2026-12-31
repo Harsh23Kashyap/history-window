@@ -202,6 +202,12 @@
   }
 }
 </style>
+<style>
+#ui-content:has(#workbench[hidden]):not(:has(#status button)) > details,
+body:has(#workbench[hidden]):not(:has(#status button)) > footer {
+  visibility: hidden;
+}
+</style>
 </head>
   <body>
     <a class="skip" href="#controls">Skip to study controls</a>

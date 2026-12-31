@@ -185,7 +185,24 @@
         }
       }
     </style>
-  </head>
+  <style>
+
+@media (max-width: 720px) {
+  #ui-toolbar {
+    position: static !important;
+    width: fit-content;
+    max-width: calc(100% - 24px);
+    margin: 1rem auto;
+    flex-wrap: wrap;
+    box-shadow: none;
+  }
+
+  #ui-toolbar :is(#drag, .toolbar-grip, [title="Drag to reposition"]) {
+    display: none !important;
+  }
+}
+</style>
+</head>
   <body>
     <a class="skip" href="#controls">Skip to study controls</a>
     <header>
